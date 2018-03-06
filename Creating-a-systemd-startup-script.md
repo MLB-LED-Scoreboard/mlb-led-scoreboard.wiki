@@ -12,7 +12,7 @@ Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2"
 WorkingDirectory=/home/pi/mlb-led-scoreboard
 ExecStart=/usr/bin/python main.py $SCOREBOARD_ARGS
 Restart=always
-RestartSec=5
+RestartSec=2
 
 [Install]
 WantedBy=multi-user.target
