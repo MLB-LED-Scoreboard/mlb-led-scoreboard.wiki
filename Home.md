@@ -1,3 +1,3 @@
 # Welcome to the mlb-led-scoreboard wiki!
 
-Starting script on startup
+* [Starting the scoreboard on startup](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script)
