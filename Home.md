@@ -2,9 +2,10 @@
 
 ### Bill of Materials (BOM)
 
-##### **Standard 32x32 Raspberry Pi 3 Build**
+#### **Standard 32x32 Raspberry Pi 3 Build**
 
 [Shortcut to Adafruit Part List](http://www.adafruit.com/wishlists/455775)
+
 [Shortcut to Amazon Idea List](http://www.adafruit.com/wishlists/457080)
 
 1. Raspberry Pi 3
@@ -16,7 +17,7 @@
 7. 5V 4A (4000mA) switching power supply
 8. Wireless Keyboard and Mouse Combo
 
-##### Swap out LED Matrix Panel 32x32 with [a 64x32 Panel](https://www.adafruit.com/product/2277)
+#### Swap out LED Matrix Panel 32x32 with [a 64x32 Panel](https://www.adafruit.com/product/2277)
 
 
 ### Helpful Tips:
