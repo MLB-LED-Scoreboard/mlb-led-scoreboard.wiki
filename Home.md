@@ -4,8 +4,8 @@
 
 ##### **Standard 32x32 Raspberry Pi 3 Build**
 
-(Shortcut to Adafruit Part List)[http://www.adafruit.com/wishlists/455775]
-(Shortcut to Amazon Idea List)[http://www.adafruit.com/wishlists/457080]
+[Shortcut to Adafruit Part List](http://www.adafruit.com/wishlists/455775)
+[Shortcut to Amazon Idea List](http://www.adafruit.com/wishlists/457080)
 
 1. Raspberry Pi 3
 2. RGB LED Matrix Panel 32x32 (5mm Pitch)
@@ -15,6 +15,8 @@
 6. 8GB Class 10 SD/Micro SD Memory Card
 7. 5V 4A (4000mA) switching power supply
 8. Wireless Keyboard and Mouse Combo
+
+##### Swap out LED Matrix Panel 32x32 with [a 64x32 Panel](https://www.adafruit.com/product/2277)
 
 
 ### Helpful Tips:
