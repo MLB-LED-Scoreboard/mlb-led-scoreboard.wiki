@@ -21,7 +21,7 @@
 
 ### Build Instructions
 
-1. Gather Materials
+1. [Gather Materials](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki#bill-of-materials-bom)
 2. Follow Adafruit instructions for the [LED RTC Pi HAT assembly](https://learn.adafruit.com/adafruit-rgb-matrix-plus-real-time-clock-hat-for-raspberry-pi) 
 3. Assemble rest of hardware; use a HDMI cable, keyboard and mouse for easy access. "Headless" setup instructions might be posted later. 
 4. Prepare Raspberry Pi Operating System called "Raspbian"
@@ -33,7 +33,7 @@
      * wait for operation to be over before ejecting card from computer
      * insert ejected micro sd card into raspberry pi's micro sd card port
 5. Be sure to check hardware setup and that micro sd card is securely in Raspberry Pi port before powering up.
-6. git clone this repo
+6. Follow [Installation instructions in README](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard#installation)
 7. Experiment with repo options for best user experience
 
 ### Helpful Tips:
