@@ -19,6 +19,22 @@
 
 #### Swap out LED Matrix Panel 32x32 with [a 64x32 Panel](https://www.adafruit.com/product/2277)
 
+### Build Instructions
+
+1. Gather Materials
+2. Follow Adafruit instructions for the [LED RTC Pi HAT assembly](https://learn.adafruit.com/adafruit-rgb-matrix-plus-real-time-clock-hat-for-raspberry-pi) 
+3. Assemble rest of hardware; use a HDMI cable, keyboard and mouse for easy access. "Headless" setup instructions might be posted later. 
+4. Prepare Raspberry Pi Operating System called "Raspbian"
+* Insert SD Card with Micro SD card into port suitable with your computer.
+* [download etcher - helps to write Raspbian OS to Micro SD card](https://etcher.io/)
+* [download raspbian OS](https://www.raspberrypi.org/downloads/raspbian/)
+* open etcher
+* select raspbian OS as image to be written to micro SD card
+* wait for operation to be over before ejecting card from computer
+* insert ejected micro sd card into raspberry pi's micro sd card port
+5. Be sure to check hardware setup and that micro sd card is securely in Raspberry Pi port before powering up.
+6. git clone this repo
+7. Experiment with repo options for best user experience
 
 ### Helpful Tips:
 
