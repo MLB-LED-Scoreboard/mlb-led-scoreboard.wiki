@@ -6,7 +6,7 @@
 
 [Shortcut to Adafruit Part List](http://www.adafruit.com/wishlists/455775)
 
-[Shortcut to Amazon Idea List](http://www.adafruit.com/wishlists/457080)
+[Shortcut to Amazon Idea List](http://a.co/d88OgSC)
 
 1. Raspberry Pi 3
 2. RGB LED Matrix Panel 32x32 (5mm Pitch)
