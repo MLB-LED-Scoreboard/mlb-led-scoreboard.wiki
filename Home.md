@@ -10,7 +10,9 @@
 
 1. Raspberry Pi 3
 2. RGB LED Matrix Panel 32x32 (5mm Pitch)
-3. Adafruit RGB Matrix HAT + RTC for Raspberry Pi - Mini Kit
+3. Adafruit RGB Matrix HAT + RTC for Raspberry Pi - Mini Kit **OR IF YOU DON'T WANT TO SOLDER**: Adafruit RGB Matrix Bonnet
+
+
 4. CR1220 12mm diameter - 3V Lithium Coin Cell Battery
 5. Brass M2.5 Standoffs for Pi HATs - Pack of 2
 6. 8GB Class 10 SD/Micro SD Memory Card
@@ -22,7 +24,7 @@
 ### Build Instructions
 
 1. [Gather Materials](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki#bill-of-materials-bom)
-2. Follow Adafruit instructions for the [LED RTC Pi HAT assembly](https://learn.adafruit.com/adafruit-rgb-matrix-plus-real-time-clock-hat-for-raspberry-pi) 
+2. Follow Adafruit instructions for the [LED RTC Pi HAT assembly](https://learn.adafruit.com/adafruit-rgb-matrix-plus-real-time-clock-hat-for-raspberry-pi). If you're using a Bonnet (no soldering!) you should just be able to plug the bonnet directly into the Pi's GPIO pins.
 3. Assemble rest of hardware; use a HDMI cable, keyboard and mouse for easy access. "Headless" setup instructions might be posted later. 
 4. Prepare Raspberry Pi Operating System called "Raspbian"
      * Insert SD Card with Micro SD card into port suitable with your computer.
