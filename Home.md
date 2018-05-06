@@ -12,12 +12,10 @@
 2. RGB LED Matrix Panel 32x32 (5mm Pitch)
 3. Adafruit RGB Matrix HAT + RTC for Raspberry Pi - Mini Kit **OR IF YOU DON'T WANT TO SOLDER**: Adafruit RGB Matrix Bonnet
 
-
-4. CR1220 12mm diameter - 3V Lithium Coin Cell Battery
-5. Brass M2.5 Standoffs for Pi HATs - Pack of 2
-6. 8GB Class 10 SD/Micro SD Memory Card
-7. 5V 4A (4000mA) switching power supply (x2, the board uses a lot of juice so it's recommended to have one for the board and one for the Pi)
-8. Wireless Keyboard and Mouse Combo
+4. Brass M2.5 Standoffs for Pi HATs - Pack of 2
+5. 8GB Class 10 SD/Micro SD Memory Card
+6. 5V 4A (4000mA) switching power supply (x2, the board uses a lot of juice so it's recommended to have one for the board and one for the Pi)
+7. Wireless Keyboard and Mouse Combo
 
 #### Swap out LED Matrix Panel 32x32 with [a 64x32 Panel](https://www.adafruit.com/product/2277)
 
