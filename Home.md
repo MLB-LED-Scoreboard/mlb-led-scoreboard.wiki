@@ -40,7 +40,8 @@
 
 ### Helpful Tips:
 
-* What's the difference in LED Pitch? 
+* What's the difference in LED Pitch?
+  * LED pitch is the size of the LEDs. Adafruit sells many different pitches per dimension type. A 6mm 64x32 is *much* bigger than a 4mm. If you're sitting close to your scoreboard (it's on your work desk for example), then you might consider getting a smaller pitch so the colors are nice and saturated up close. If you're wall-mounting it in your man-cave as some sick DIY furniture, a larger pitch may be what you want.
 
 * [Starting the scoreboard on startup](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script)
 
