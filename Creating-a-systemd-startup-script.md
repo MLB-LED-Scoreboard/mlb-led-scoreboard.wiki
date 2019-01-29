@@ -45,6 +45,11 @@ It's beyond the scope of this wiki page to troubleshoot things if things don't w
 $  sudo service mlb-led-scoreboard status
 ```
 
+One last command you can use if you're having issues with the scoreboard to view a full log of what the scoreboard has been printing in the background is as follows. You can change the `--since` attribute to whatever time you wish to look at.
+```
+$ sudo journalctl -u mlb-led-scoreboard --since "5 minutes ago"
+```
+
 Now, just reboot your Raspberry Pi to make sure everything starts up on boot for you!
 ```
 $  sudo reboot
