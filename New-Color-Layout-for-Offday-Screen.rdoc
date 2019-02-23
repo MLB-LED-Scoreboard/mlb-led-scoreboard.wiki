@@ -1,9 +1,8 @@
-![](https://i.imgur.com/nokXFxD.jpg)
+https://i.imgur.com/nokXFxD.jpg
 
 This color layout changes the 'Offday' screen from a monochrome Yellow to a multicolor display.  The text below should be put in a "scoreboard.json" file in the 'ledcolors' folder and will override the default colors.  It leaves the color scheme of the other screens unchanged.  Enjoy!
 
-'''
-"offday": {
+ "offday": {
     "scrolling_text": {
       "r": 51,
       "g": 255,
@@ -45,4 +44,3 @@ This color layout changes the 'Offday' screen from a monochrome Yellow to a mult
       "b": 59
     }
   },
-'''
