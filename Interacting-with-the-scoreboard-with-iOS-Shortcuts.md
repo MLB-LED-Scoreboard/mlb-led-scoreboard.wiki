@@ -13,7 +13,7 @@ These steps assume you've created the [systemd service script](https://github.co
 1. Restart/Stop/Start the board - Pick one action! 
 `sudo service mlb-led-scoreboard restart/stop/start`
 2. Updating the board from git
-`cd mlb-led-scoreboard ; sudo ./install.sh -n`
+`cd mlb-led-scoreboard ; sudo ./install.sh -n ; sudo service mlb-led-scoreboard restart`
 
 # Using Siri with the actions 
 1. Tap the Switch icon in the top right (under Done)
