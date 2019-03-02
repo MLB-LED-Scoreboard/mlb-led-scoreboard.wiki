@@ -1,11 +1,11 @@
-With the [https://itunes.apple.com/us/app/shortcuts/id915249334?mt=8](Shortcuts) app on iOS you can easily ssh into the scoreboard to interact with it.
+With the [Shortcuts](https://itunes.apple.com/us/app/shortcuts/id915249334?mt=8) app on iOS you can easily ssh into the scoreboard to interact with it.
 
-These steps assume you've created the [https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script](systemd service script) for starting your scoreboard when you boot your Pi.
+These steps assume you've created the [systemd service script](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script) for starting your scoreboard when you boot your Pi.
 
 # Setup
 1. From Shortcuts create a new custom Shortcut using the + button in the top right corner.
 2. Search for "ssh" and select "Run Script Over SSH"
-3. For "Host" you'll need to know the hostname or IP address of your scoreboard in order to proceed. You can set the hostname with [https://geek-university.com/raspberry-pi/change-raspberry-pis-hostname/](raspi-config) or you can find the IP address with [https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/finding-your-pis-ip-address](ifconfig). I use hostname since the IP address can change over time.
+3. For "Host" you'll need to know the hostname or IP address of your scoreboard in order to proceed. You can set the hostname with [raspi-config](https://geek-university.com/raspberry-pi/change-raspberry-pis-hostname/) or you can find the IP address with [ifconfig](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-3-network-setup/finding-your-pis-ip-address). I use hostname since the IP address can change over time.
 4. Port stays at 22.
 5. User is pi and password is the password you set with raspi-config.
 
