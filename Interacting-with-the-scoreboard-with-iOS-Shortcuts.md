@@ -10,8 +10,10 @@ These steps assume you've created the [systemd service script](https://github.co
 5. User is pi and password is the password you set with raspi-config.
 
 # Scripts
-1. Restart/Stop/Start the board - Pick one action! (sudo service mlb-led-scoreboard restart/stop/start)
-2. Updating the board (cd mlb-led-scoreboard ; sudo ./install.sh -n)
+1. Restart/Stop/Start the board - Pick one action! 
+`sudo service mlb-led-scoreboard restart/stop/start`
+2. Updating the board from git
+`cd mlb-led-scoreboard ; sudo ./install.sh -n`
 
 # Using Siri with the actions 
 1. Tap the Switch icon in the top right (under Done)
