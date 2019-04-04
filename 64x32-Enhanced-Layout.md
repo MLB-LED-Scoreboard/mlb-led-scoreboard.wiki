@@ -5,7 +5,7 @@ Enhancement of v3.2.1 default 64x32 LED layout.
 
 [64x32 Enhanced Layout Photo](https://drive.google.com/open?id=1zk0atSn5USdAuh0R9SkDgRvvS-Nlu4BZ)
 
-```
+```json
 {
   "defaults": {
     "font_name": "4x6"
