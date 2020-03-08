@@ -42,8 +42,8 @@ This layout optimizes the screen real estate and attempts to visually balance on
   "inning": {
     "break": {
       "number": {
-        "x": 51,
-        "y": 21
+        "x": 49,
+        "y": 20
       },
       "text": {
         "x": 49,
