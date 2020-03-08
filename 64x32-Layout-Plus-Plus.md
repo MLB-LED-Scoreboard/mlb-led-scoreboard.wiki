@@ -2,8 +2,6 @@ This layout optimizes the screen real estate and attempts to visually balance on
 
 ![64x32 layout](https://i.imgur.com/uwTAaPz.png)
 
-**This is still a work in progress so edge cases like No Hitters, etc. may be misaligned.**
-
 ```
 {
   "defaults": {
@@ -135,21 +133,21 @@ This layout optimizes the screen real estate and attempts to visually balance on
   "pregame": {
     "scrolling_text": {
       "x": 0,
-      "y": 31,
+      "y": 30,
       "width": 64,
       "warmup": {
         "x": 0,
-        "y": 31,
+        "y": 30,
         "width": 64
       }
     },
     "start_time": {
-      "x": 32,
-      "y": 22
+      "x": 49,
+      "y": 15
     },
     "warmup_text": {
-      "x": 32,
-      "y": 22
+      "x": 49,
+      "y": 15
     }
   },
   "standings": {
@@ -288,3 +286,5 @@ This layout optimizes the screen real estate and attempts to visually balance on
   }
 }
 ```
+
+_This is still a work in progress so edge cases like No Hitters, etc. may be misaligned._
