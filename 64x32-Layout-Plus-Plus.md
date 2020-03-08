@@ -9,7 +9,7 @@ This layout optimizes the screen real estate and attempts to visually balance on
   },
   "bases": {
     "1B": {
-      "x": 36,
+      "x": 50,
       "y": 11,
       "size": 10
     },
@@ -19,7 +19,7 @@ This layout optimizes the screen real estate and attempts to visually balance on
       "size": 10
     },
     "3B": {
-      "x": 50,
+      "x": 36,
       "y": 11,
       "size": 10
     }
