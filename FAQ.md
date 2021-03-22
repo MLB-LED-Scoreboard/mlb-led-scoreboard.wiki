@@ -15,7 +15,13 @@
 **My PI 3 B+ doesn't attach to the Adafruit RGB Matrix Bonnet**
 > You can purchase header extenders:https://www.adafruit.com/product/1979
 
-## Adding Additional Boards
+## Setup
+Coming soon
+
+## Customization
+Coming soon
+
+## Additional Boards
 **Is daisy chaining boards is a difficult process?**
 > You’ll want to refer to https://github.com/hzeller/rpi-rgb-led-matrix (The matrix driver the scoreboard uses)
 > Short answer: it is that simple, you just pass a --led-chain or --led-parallel to determine the size of the chain and orientation
