@@ -13,8 +13,8 @@
 **What are Adafruit RGB Matrix Bonnet criteria?**
 > "Bonnet" boards work on any Raspberry Pi with a 40-pin GPIO header — Zero, Zero W/WH, Model A+, B+, Pi 2, Pi 3, and Pi 4.
 
-**My PI 3 B+ doesn't attach to the Adafruit RGB Matrix Bonnet**
-> You can purchase header extenders:https://www.adafruit.com/product/1979
+**What happens if my Adafruit RGB Matrix Bonnet doesn't fit?**
+> You will need to purchase header extenders:https://www.adafruit.com/product/1979
 
 ## Setup
 Coming soon
