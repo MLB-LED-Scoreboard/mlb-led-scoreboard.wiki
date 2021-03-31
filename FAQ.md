@@ -67,11 +67,11 @@ Second, create cron job to trigger the event and you do this within the terminal
 `crontab -e`
 
 Now add the times you want it to start and stop
-`# Start at 7am`
-`0 7 * * * sudo service mlb-led-scoreboard start`
 
-`#stop at 8pm`
-`0 20 * * * sudo service mlb-led-scoreboard stop`
+#Start at 7am
+0 7 * * * sudo service mlb-led-scoreboard start
+#stop at 8pm
+0 20 * * * sudo service mlb-led-scoreboard stop
 
 To understand cron time, here a resource for you https://crontab.guru/
 
