@@ -29,6 +29,8 @@ If you have a pi4, there is a high possibility your power over the ethernet port
 ## How do I use flags?
 You can use multiple of these flags to modify your led matrix. The full list is found here - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard#flags
 
+This is an example of what adjustments you might put in to turn on the scoreboard
+
 `sudo python main.py --led-gpio-mapping="adafruit-hat" --led-slowdown-gpio=4 --led-brightness=80`
 
 # Trouble Shooting
