@@ -64,6 +64,7 @@ You might not always want your scoreboard on. This is how you can set up a timer
 First, following the steps listed here to create the service - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script
 
 Second, create cron job to trigger the event and you do this within the terminal
+
 `crontab -e`
 
 Now add the times you want it to start and stop
