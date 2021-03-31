@@ -58,6 +58,23 @@ Some used a shadowbox frame that you can get on amazon or Micheals. You can expl
 * https://www.thingiverse.com/thing:2732552
 * https://www.thingiverse.com/thing:4248711 
 
+### Creating a Timer
+You might not always want your scoreboard on. This is how you can set up a timer to turn and off your scoreboard.
+
+First, following the steps listed here to create the service - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script
+
+Second, create cron job to trigger the event and you do this within the terminal
+`crontab -e`
+
+Now add the times you want it to start and stop
+`# Start at 7am`
+`0 7 * * * sudo service mlb-led-scoreboard start`
+
+`#stop at 8pm`
+`0 20 * * * sudo service mlb-led-scoreboard stop`
+
+To understand cron time, here a resource for you https://crontab.guru/
+
 ### Is daisy chaining boards is a difficult process?
 You’ll want to refer to https://github.com/hzeller/rpi-rgb-led-matrix (The matrix driver the scoreboard uses)
 * Short answer: it is that simple, you just pass a --led-chain or --led-parallel to determine the size of the chain and orientation
