@@ -86,7 +86,7 @@ This stops the scoreboard at 8pm
 
 To understand cron time, here a resource for you https://crontab.guru/
 
-### Is it hard adding a new led panel?
+### Can I add additional panels?
 You’ll want to refer to https://github.com/hzeller/rpi-rgb-led-matrix (The matrix driver the scoreboard uses)
 * Short answer: it is that simple, you just pass a --led-chain or --led-parallel to determine the size of the chain and orientation
 * Long answer: There are probably caveats (i.e. panels with different sizes, orientations, etc.) The scoreboard will need to support whatever matrix size the total of the panels creates
