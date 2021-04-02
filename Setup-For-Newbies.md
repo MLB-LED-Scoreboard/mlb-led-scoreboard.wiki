@@ -1,0 +1,129 @@
+# Hardware
+
+## Required Parts
+* Raspberry Pi Kit ([3b+](https://www.amazon.com/CanaKit-Raspberry-Power-Supply-Listed/dp/B07BC6WH7V/ref=sr_1_5?crid=26O76JAKQMU7&dchild=1&keywords=raspberry+pi+3+b%2B+kit&qid=1617391909&s=electronics&sprefix=raspberry+3+B+kit%2Celectronics%2C141&sr=1-5), 3A+, [4B](https://www.amazon.com/CanaKit-Raspberry-4GB-Basic-Kit/dp/B07TXKY4Z9/ref=sr_1_6?dchild=1&keywords=raspberry+pi+4b+kit&qid=1617391978&s=electronics&sr=1-6))
+* Adafruit RGB Matrix Bonnet
+* [Header Extender](https://www.adafruit.com/product/4079)
+* Led Matrix (32x32, 64x64, 64,32)
+* 5v 4amp - or - 5v 10amp power supply
+* 8GB Class 10 SD/Micro SD Memory Card - This is our raspberry pi's harddrive
+
+## Additional Materials
+* Computer that has an SD card slot
+* Keyboard
+* Mouse
+* HDMI cable if you have a Raspberry 3 | Mini HDMI cable if you have a Raspberry 4
+
+## Choosing the right LED matrix board
+Matrix board comes in different sizes and they are defined by the number of LEDs and spacing between each LED. This is really important because the closer the LED are from each other the harder it is to read from a distance. This also affects the size of your LED matrix. A 32x32 at 6mm pitch is about 7.5 inches big where as a 32x32 at 4mm will be 5 inches big. 
+
+### 32x32 RGB LED Matrix
+This is great to hang or you sit more than 6 feet away.
+* 6mm- https://www.adafruit.com/product/1484
+* 5mm - https://www.adafruit.com/product/2026
+
+### 64x32 RGB LED Matrix
+This is great to hang or you sit more than 6 feet away.
+* 5mm pitch - https://www.adafruit.com/product/2277
+* 3 mm pitch -  https://www.adafruit.com/product/2279
+
+### 64 x 64 RGB LED Matrix
+This is great when you are less than 12 feet away. However, you will need to [modify your RGB bonnet](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
+* 2.5mm - https://www.adafruit.com/product/3649
+* 3mm - https://www.adafruit.com/product/4732
+
+# Setting Up Your Raspberry Pi
+
+## Preparing Your Operating System
+We are going to download and write the Raspberry operating system onto our SD card. [How-To Video](https://youtu.be/ntaXWS8Lk34)
+
+1. Plug your SD card into your computer.
+2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
+3. Launch the Rasberry Pi's Imager and click the **CHOOSE OS** button.
+4. Select Rasberry Pi OS (32 Bit)
+5. Now Click, **CHOOSE STORAGE** and select your SD Card
+6. Last, click **WRITE**. It will prompt you when you are done.
+7. Now eject and remove your SD card and stick it into your Rasberry Pi. The slot is located under the board.
+
+## Assembling Your Raspberry Pi
+
+## Starting Up Your Raspberry Pi
+[Watch the how-to video](https://www.youtube.com/watch?v=BpJCAafw2qE)
+
+Now plug in the power cord, this will boot up your raspberry pi. Note, a Rasberry Pi does not have a power button. You will have to manually shut this down. If you pull out the cord, you may corrupt your SD card. In booting up your pi once it is shut down, just pull the plug out of the wall and put it back in.
+
+Key things you will need to do;
+* Connect to your wifi
+* Update your admin password
+* Run software updates
+* Update your timezone
+
+# Setting Up The MLB Scoreboard
+
+## Install the Software
+
+## Running the Scoreboard
+
+## Tweaking Your Matrix
+
+### How do I use flags?
+You can use multiple of these flags to modify your led matrix. The full list is found here - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard#flags
+
+This is an example of what adjustments you might put in to turn on the scoreboard
+
+`sudo python main.py --led-gpio-mapping="adafruit-hat" --led-slowdown-gpio=4 --led-brightness=80`
+
+### My Led Matrix is Flickering or Glitching
+This seems to be a common occurrence for multiple users.
+First, try slowing down GPIO. You will need to do this for faster Pis and/or slower panels. You have the ability to set it from 0-4. The default is 1.
+
+`sudo python main.py --led-gpio-mapping="adafruit-hat" --led-slowdown-gpio=4`
+
+If that doesn't work, try following the troubleshooting steps found here https://github.com/hzeller/rpi-rgb-led-matrix#troubleshooting. Sometimes it could be other services that might be causing the issue.
+
+### I am getting a low voltage warning
+There are three ways to solve this issue;
+First, lower your led brightness level to reduce your energy usage. You can do this by using the --led-brightness flag. You have the ability to set your brightness from 0-100
+
+`sudo python main.py --led-gpio-mapping="adafruit-hat" --led-brightness=80`
+
+Second, try adding powering your raspberry pi as well as the bonnet. It's not the most appealing method, but it works.
+
+Third, try purchasing a higher voltage power supply. Try using a 5v 10amp power adapter - https://www.adafruit.com/product/658 
+
+
+# Additional Mods
+### Scoreboard Case Ideas
+Some used a shadowbox frame that you can get on amazon or Micheals. You can explore https://www.thingiverse.com/ for 3d printed ideas
+* https://www.thingiverse.com/thing:3247669
+* https://www.thingiverse.com/thing:2732552
+* https://www.thingiverse.com/thing:4248711 
+
+### 64x64 Panel Mod
+If you are using a bonnet, you will need to place a dot of solder on 8 on the E. I recommend looking over the this [How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
+
+### Creating a timer to turn on and off your scroreboard
+You might not always want your scoreboard on. This is how you can set up a timer to turn and off your scoreboard.
+
+First, following the steps listed here to create the service - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script
+
+Second, create cron job to trigger the event and you do this within the terminal
+
+`crontab -e`
+
+Now add the times you want it to start and stop
+
+This starts the scoreboard at 7am
+
+`0 7 * * * sudo service mlb-led-scoreboard start`
+
+This stops the scoreboard at 8pm
+
+`0 20 * * * sudo service mlb-led-scoreboard stop`
+
+To understand cron time, here a resource for you https://crontab.guru/
+
+### Can I add additional panels?
+You’ll want to refer to https://github.com/hzeller/rpi-rgb-led-matrix (The matrix driver the scoreboard uses)
+* Short answer: it is that simple, you just pass a --led-chain or --led-parallel to determine the size of the chain and orientation
+* Long answer: There are probably caveats (i.e. panels with different sizes, orientations, etc.) The scoreboard will need to support whatever matrix size the total of the panels creates
