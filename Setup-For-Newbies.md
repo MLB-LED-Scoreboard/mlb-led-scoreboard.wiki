@@ -42,10 +42,10 @@ We are going to download and write the Raspberry operating system onto our SD ca
 1. Plug your SD card into your computer.
 2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
 3. Launch the Rasberry Pi's Imager and click the **CHOOSE OS** button.
-4. Select Rasberry Pi OS (32 Bit)
+4. Select **Rasberry Pi OS (32 Bit)**
 5. Now Click, **CHOOSE STORAGE** and select your SD Card
 6. Last, click **WRITE**. It will prompt you when you are done.
-7. Now eject and remove your SD card and stick it into your Rasberry Pi. The slot is located under the board.
+7. Now **eject** and **remove** your SD card and stick it into your Rasberry Pi. The slot is located under the board.
 
 ## Assembling Your Raspberry Pi
 
