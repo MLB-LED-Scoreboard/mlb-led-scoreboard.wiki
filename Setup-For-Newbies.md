@@ -37,7 +37,7 @@ This is great when you are less than 12 feet away. However, you will need to [mo
 # Setting Up Your Raspberry Pi
 
 ## Preparing Your Operating System
-We are going to download and write the Raspberry operating system onto our SD card. [How-To Video](https://youtu.be/ntaXWS8Lk34)
+We are going to download and write the Raspberry operating system onto our SD card. You will need your desktop or notebook computer for this, SD card, and SD reader. [How-To Video](https://youtu.be/ntaXWS8Lk34)
 
 1. Plug your SD card into your computer.
 2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
