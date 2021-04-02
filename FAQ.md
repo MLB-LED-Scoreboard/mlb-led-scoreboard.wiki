@@ -8,8 +8,7 @@ No, the case/fan may not fit with a bonnet attached.
 
 ### How to set up a Rasberry Pi
 If you are new to raspberry pi's I recommend watching this step-by-step tutorial on how to set up, install your OS, and basic intro tips. 
-
->https://www.youtube.com/watch?v=BpJCAafw2qE
+[Watch the how-to video](https://www.youtube.com/watch?v=BpJCAafw2qE)
 
 # Adafruit RGB Matrix
 ### What Size of Matrix should I get?
@@ -17,13 +16,13 @@ There are two factors in selecting a matrix; the number of pixels and the pitch 
 
 For example; my 32x32 at 6mm pitch is about 7.5 inches big, whereas my 64x64 at 2.5mm Pitch is 6.25 inches big.
 
+Note: If you purchase a 64x64 you will need to mod your bonnet ([How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462))
+
 ### What are Adafruit RGB Matrix Bonnet criteria?
 The RGB Matrix Bonnet boards work on any Raspberry Pi with a 40-pin GPIO header — Zero, Zero W/WH, Model A+, B+, Pi 2, Pi 3, and Pi 4.
 
 ### My Bonnet doesn't fit on my pi
-If you have a pi4, there is a high possibility your power over the ethernet port will be blocking your bonnet. You can either remove those pins or purchase header extenders: 
-
-> https://www.adafruit.com/product/4079
+If you have a pi4, there is a high possibility your power over the ethernet port will be blocking your bonnet. You can either remove those pins or purchase header extenders. [Buy the extender (Adafruit)](https://www.adafruit.com/product/4079)
 
 # Setup
 ## How do I use flags?
@@ -60,7 +59,11 @@ Some used a shadowbox frame that you can get on amazon or Micheals. You can expl
 * https://www.thingiverse.com/thing:2732552
 * https://www.thingiverse.com/thing:4248711 
 
-### Creating a Timer
+### Get your 64x64 Panel to work
+If you are using a bonnet, you will need to place a dot of solder on 8 on the E. I recommend looking over the this [How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
+![](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
+
+### Creating a timer to turn on and off your scroreboard
 You might not always want your scoreboard on. This is how you can set up a timer to turn and off your scoreboard.
 
 First, following the steps listed here to create the service - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script
