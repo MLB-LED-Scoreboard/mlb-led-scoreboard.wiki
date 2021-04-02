@@ -21,11 +21,13 @@ Matrix board comes in different sizes and they are defined by the number of LEDs
 This is great to hang or you sit more than 6 feet away.
 * 6mm- https://www.adafruit.com/product/1484
 * 5mm - https://www.adafruit.com/product/2026
+* 4mm - https://www.adafruit.com/product/607
 
 ### 64x32 RGB LED Matrix
 This is great to hang or you sit more than 6 feet away.
-* 5mm pitch - https://www.adafruit.com/product/2277
-* 3 mm pitch -  https://www.adafruit.com/product/2279
+* 5mm - https://www.adafruit.com/product/2277
+* 4mm - https://www.adafruit.com/product/2278
+* 3mm -  https://www.adafruit.com/product/2279
 
 ### 64 x 64 RGB LED Matrix
 This is great when you are less than 12 feet away. However, you will need to [modify your RGB bonnet](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
