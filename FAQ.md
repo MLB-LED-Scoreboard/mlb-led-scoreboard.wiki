@@ -35,6 +35,12 @@ This is an example of what adjustments you might put in to turn on the scoreboar
 
 `sudo python main.py --led-gpio-mapping="adafruit-hat" --led-slowdown-gpio=4 --led-brightness=80`
 
+Remember you need to be in your mlb-led-scoreboard directory. 
+
+To get into your directory, type the following command in.
+ 
+`cd /home/pi/mlb-led-scoreboard`
+
 # Trouble Shooting
 
 ### My Led Matrix is Flickering or Glitching
