@@ -29,15 +29,15 @@ This is great to hang or you sit more than 6 feet away.
 * 4mm - https://www.adafruit.com/product/2278
 * 3mm -  https://www.adafruit.com/product/2279
 
-### 64 x 64 RGB LED Matrix
+### 64x64 RGB LED Matrix
 This is great when you are less than 12 feet away. However, you will need to [modify your RGB bonnet](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
-* 2.5mm - https://www.adafruit.com/product/3649
 * 3mm - https://www.adafruit.com/product/4732
+* 2.5mm - https://www.adafruit.com/product/3649
 
 # Setting Up Your Raspberry Pi
 
 ## Preparing Your Operating System
-We are going to download and write the Raspberry operating system onto our SD card. You will need your desktop or notebook computer for this, SD card, and SD reader. [How-To Video](https://youtu.be/ntaXWS8Lk34)
+We are going to download and write the Raspberry operating system onto our SD card. You will need your desktop or notebook computer for this, SD card, SD reader, and Rasberry Pi's Imager Software. [How-To Video](https://youtu.be/ntaXWS8Lk34)
 
 1. Plug your SD card into your computer.
 2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
