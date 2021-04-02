@@ -62,7 +62,7 @@ Some used a shadowbox frame that you can get on amazon or Micheals. You can expl
 * https://www.thingiverse.com/thing:2732552
 * https://www.thingiverse.com/thing:4248711 
 
-### Get your 64x64 Panel to work
+### 64x64 Panel Mod
 If you are using a bonnet, you will need to place a dot of solder on 8 on the E. I recommend looking over the this [How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
 
 ### Creating a timer to turn on and off your scroreboard
