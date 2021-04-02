@@ -11,12 +11,15 @@ If you are new to raspberry pi's I recommend watching this step-by-step tutorial
 [Watch the how-to video](https://www.youtube.com/watch?v=BpJCAafw2qE)
 
 # Adafruit RGB Matrix
-### What Size of Matrix should I get?
+### What Size of LED Matrix should I get?
 There are two factors in selecting a matrix; the number of pixels and the pitch of the pixels "aka distance". A 64x64 or 64x128 will create a better picture when you are closer up, while a 32x32 or 32x64 is better at a distance around 6+ feet.
 
 For example; my 32x32 at 6mm pitch is about 7.5 inches big, whereas my 64x64 at 2.5mm Pitch is 6.25 inches big.
 
 Note: If you purchase a 64x64 you will need to mod your bonnet ([How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462))
+
+## What should I get Adafruit RGB Matrix HAT or the Adafruit RGB Matrix Bonnet?
+Simple, have you ever soldered before? Are you good at soldering? Then get the [Adafruit RGB Matrix Hat](https://www.adafruit.com/product/2345)because you will be soldering around 30pins. Otherwise, get the [Adafruit RGB Matrix Bonnet](https://www.adafruit.com/product/3211). It just snaps right on your Pi.
 
 ### What are Adafruit RGB Matrix Bonnet criteria?
 The RGB Matrix Bonnet boards work on any Raspberry Pi with a 40-pin GPIO header — Zero, Zero W/WH, Model A+, B+, Pi 2, Pi 3, and Pi 4.
@@ -61,8 +64,6 @@ Some used a shadowbox frame that you can get on amazon or Micheals. You can expl
 
 ### Get your 64x64 Panel to work
 If you are using a bonnet, you will need to place a dot of solder on 8 on the E. I recommend looking over the this [How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
-
-![](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
 
 ### Creating a timer to turn on and off your scroreboard
 You might not always want your scoreboard on. This is how you can set up a timer to turn and off your scoreboard.
