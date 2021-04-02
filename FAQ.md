@@ -18,7 +18,7 @@ For example; my 32x32 at 6mm pitch is about 7.5 inches big, whereas my 64x64 at 
 
 Note: If you purchase a 64x64 you will need to mod your bonnet ([How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462))
 
-### Should I get Adafruit RGB Matrix HAT or the Adafruit RGB Matrix Bonnet?
+### Should I get RGB Matrix HAT or the RGB Matrix Bonnet?
 Simple, have you ever soldered before? Are you good at soldering? Then get the [Adafruit RGB Matrix Hat](https://www.adafruit.com/product/2345)because you will be soldering around 30pins. Otherwise, get the [Adafruit RGB Matrix Bonnet](https://www.adafruit.com/product/3211). It just snaps right on your Pi.
 
 ### What are Adafruit RGB Matrix Bonnet criteria?
