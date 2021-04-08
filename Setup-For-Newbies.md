@@ -6,7 +6,7 @@
 * [Header Extender](https://www.adafruit.com/product/4079)
 * Led Matrix (32x32, 64x64, 128x32)
 * 5v 4amp - or - 5v 10amp power supply
-* 8GB Class 10 SD/Micro SD Memory Card - This is our raspberry pi's harddrive
+* 8GB Class 10 SD/Micro SD Memory Card
 
 ## Additional Materials
 * Computer that has an SD card slot
