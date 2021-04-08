@@ -62,6 +62,7 @@ We are going to download and write the Raspberry operating system onto our SD ca
 ## Assembling Your Raspberry Pi
 
 ### What you will need
+**For the Rasberry Pi**
 * Raspberry Pi
 * Heat sink stickers
 * Newly imaged Micro SD card
@@ -70,6 +71,8 @@ We are going to download and write the Raspberry operating system onto our SD ca
 * Wireless/wired keyboard
 * HDMI Cable
 * Header Extender
+
+**For the LED Matrix**
 * Adafruit RGB Bonnet
 * LED Matrix
 * Power Cable for RGB LED Matrix (Red/black wire)
@@ -79,14 +82,32 @@ We are going to download and write the Raspberry operating system onto our SD ca
 
 ### Step by Step
 1. First place your two heatsink stickers based on the location of your instructions. They are easy to place and adjust if needed.
+
+
+![Place the three heatsink stickers on your raspberry pi](https://i.ibb.co/2sLb9qx/step-1-note.png)
+
+
 2. Next, place your Mini SD card into its slot. The slot is located underneath the board.
-3. Place your header extender in the 20pin port on your raspberry pi.
-4. Now sit that aside and grab your RGB bonnet.
-5. Use your flathead screwdriver to screw in your Power Cable for RGB LED Matrix. These are the red and black prongs, with the red cable going to the close slot to your power supply.
-7. Plug in your IDC cable (its gray cable) into the proper slot in your bonnet.
-8. Grab your LED Matrix you will notice there are two ports for your IDC cables (its gray cable) to go in. One in input and the other output. You want to find the port with an arrow pointing inward and plug the other half of your IDC cable into it(its gray cable).
-9. Plug in the port of the black/red cable into the matrix.
-10. Now grab your Rasberry Pi. Place your RGB bonnet on top of the extender pin, but don't press too hard down.
+
+
+![Insert micro sd card into your raspberry pi](https://i.ibb.co/7r9RpWb/step-2-note.png)
+
+
+3. Place your header extender in the 20pin port on your raspberry pi without placing too much force on it to bend the pins.
+
+![Add your header extender to the raspberry pi](https://i.ibb.co/ggKykqg/step-3-note.png)
+
+
+4. Now sit that aside and grab your RGB bonnet. Use your flathead screwdriver to screw in your Power Cable for RGB LED Matrix. These are the red and black prongs, with the red cable going to the close slot to your power supply.
+
+
+![Connect your power supply to the bonnet](https://i.ibb.co/D51jJMY/step-4-note.png) 
+
+
+5. Plug in your IDC cable (its gray cable) into the proper slot in your bonnet.
+6. Grab your LED Matrix you will notice there are two ports for your IDC cables (its gray cable) to go in. One in input and the other output. You want to find the port with an arrow pointing inward and plug the other half of your IDC cable into it(its gray cable).
+7. Plug in the port of the black/red cable into the matrix.
+8. Now grab your Rasberry Pi. Place your RGB bonnet on top of the extender pin, but don't press too hard down.
 11. Plug in all your HDMI connected to your monitor, wireless/wired mouse, and wireless/wired keyboard.
 12. Now connect your raspberry power supply and RGB bonnet power supply.
 13. When everything connected and ready to go, plug your power supplies into the wall and watch two lights flash. 
