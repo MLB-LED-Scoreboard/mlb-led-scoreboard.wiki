@@ -20,7 +20,7 @@
 ### Tools
 * Small flathead screwdriver
 
-## Where/How to Buy
+## Buying the Right Parts
 
 ### Choosing the right LED matrix board
 Matrix board comes in different sizes and they are defined by the number of LEDs and spacing between each LED. This is really important because the closer the LED are from each other the harder it is to read from a distance. This also affects the size of your LED matrix. A 32x32 at 6mm pitch is about 7.5 inches big whereas a 32x32 at 4mm will be 5 inches big. 
