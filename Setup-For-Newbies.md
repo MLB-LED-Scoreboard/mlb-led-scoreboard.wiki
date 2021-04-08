@@ -42,7 +42,7 @@ Matrix board comes in different sizes and they are defined by the number of LEDs
 # Setting Up Your Raspberry Pi
 
 ## Preparing Your Operating System
-We are going to download and write the Raspberry operating system onto our SD card. [Watch the How-To Video](https://youtu.be/ntaXWS8Lk34)
+We are going to download and write the Raspberry operating system onto our SD card. 
 
 ### What you will need
 * Desktop or notebook computer
@@ -50,7 +50,7 @@ We are going to download and write the Raspberry operating system onto our SD ca
 * Micro SD card
 * Rasberry Pi's Imager Software
 
-### Step by Step
+### Step by Step [(How-To Video)](https://youtu.be/ntaXWS8Lk34)
 1. Plug your SD card into your computer.
 2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
 3. Launch the Rasberry Pi's Imager and click the **CHOOSE OS** button.
