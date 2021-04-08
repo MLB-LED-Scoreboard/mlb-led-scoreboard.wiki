@@ -1,4 +1,4 @@
-# Hardware
+# What Do I Need?
 
 ## Required Parts
 * Raspberry Pi Kit ([3b+](https://www.amazon.com/CanaKit-Raspberry-Power-Supply-Listed/dp/B07BC6WH7V/ref=sr_1_5?crid=26O76JAKQMU7&dchild=1&keywords=raspberry+pi+3+b%2B+kit&qid=1617391909&s=electronics&sprefix=raspberry+3+B+kit%2Celectronics%2C141&sr=1-5), 3A+, [4B](https://www.amazon.com/CanaKit-Raspberry-4GB-Basic-Kit/dp/B07TXKY4Z9/ref=sr_1_6?dchild=1&keywords=raspberry+pi+4b+kit&qid=1617391978&s=electronics&sr=1-6))
