@@ -3,19 +3,19 @@
 ## Hardware
 
 ### Required Parts
-* Raspberry Pi Kit ([3b+](https://www.amazon.com/CanaKit-Raspberry-Power-Supply-Listed/dp/B07BC6WH7V/ref=sr_1_5?crid=26O76JAKQMU7&dchild=1&keywords=raspberry+pi+3+b%2B+kit&qid=1617391909&s=electronics&sprefix=raspberry+3+B+kit%2Celectronics%2C141&sr=1-5), 3A+, [4B](https://www.amazon.com/CanaKit-Raspberry-4GB-Basic-Kit/dp/B07TXKY4Z9/ref=sr_1_6?dchild=1&keywords=raspberry+pi+4b+kit&qid=1617391978&s=electronics&sr=1-6))
-* Adafruit RGB Matrix Bonnet
-* [Header Extender](https://www.adafruit.com/product/4079)
-* Led Matrix (32x32, 64x64, 64x32)
-* 5v 4amp - or - 5v 10amp power supply
-* 8GB Class 10 SD/Micro SD Memory Card
+1. Raspberry Pi Kit ([3b+](https://www.amazon.com/CanaKit-Raspberry-Power-Supply-Listed/dp/B07BC6WH7V/ref=sr_1_5?crid=26O76JAKQMU7&dchild=1&keywords=raspberry+pi+3+b%2B+kit&qid=1617391909&s=electronics&sprefix=raspberry+3+B+kit%2Celectronics%2C141&sr=1-5), 3A+, [4B](https://www.amazon.com/CanaKit-Raspberry-4GB-Basic-Kit/dp/B07TXKY4Z9/ref=sr_1_6?dchild=1&keywords=raspberry+pi+4b+kit&qid=1617391978&s=electronics&sr=1-6))
+2. Adafruit RGB Matrix Bonnet
+3. [Header Extender](https://www.adafruit.com/product/4079)
+4. Led Matrix (32x32, 64x64, 64x32)
+5. 5v 4amp - or - 5v 10amp power supply
+6. 8GB Class 10 SD/Micro SD Memory Card
 
 ### Additional Materials
-* Computer that has an SD card slot
-* Keyboard
-* Mouse
-* HDMI cable if you have a Raspberry 3 | Mini HDMI cable if you have a Raspberry 4
-* Monitor with HDMI port
+1. Computer that has an SD card slot
+2. Keyboard
+3. Mouse
+4. HDMI cable if you have a Raspberry 3 | Mini HDMI cable if you have a Raspberry 4
+5. Monitor with HDMI port
 
 ### Tools
 * Small flathead screwdriver
