@@ -13,9 +13,13 @@
 * Keyboard
 * Mouse
 * HDMI cable if you have a Raspberry 3 | Mini HDMI cable if you have a Raspberry 4
+* Monitor with HDMI port
+
+## Tools
+* Small flathead screwdriver
 
 ## Choosing the right LED matrix board
-Matrix board comes in different sizes and they are defined by the number of LEDs and spacing between each LED. This is really important because the closer the LED are from each other the harder it is to read from a distance. This also affects the size of your LED matrix. A 32x32 at 6mm pitch is about 7.5 inches big where as a 32x32 at 4mm will be 5 inches big. 
+Matrix board comes in different sizes and they are defined by the number of LEDs and spacing between each LED. This is really important because the closer the LED are from each other the harder it is to read from a distance. This also affects the size of your LED matrix. A 32x32 at 6mm pitch is about 7.5 inches big whereas a 32x32 at 4mm will be 5 inches big. 
 
 ### 32x32 RGB LED Matrix
 This is great to hang or you sit more than 6 feet away.
@@ -37,17 +41,55 @@ This is great when you are less than 12 feet away. However, you will need to [mo
 # Setting Up Your Raspberry Pi
 
 ## Preparing Your Operating System
-We are going to download and write the Raspberry operating system onto our SD card. You will need your desktop or notebook computer for this, SD card, SD reader, and Rasberry Pi's Imager Software. [How-To Video](https://youtu.be/ntaXWS8Lk34)
+We are going to download and write the Raspberry operating system onto our SD card. [Watch the How-To Video](https://youtu.be/ntaXWS8Lk34)
 
+### What you will need
+* Desktop or notebook computer
+* Micro SD Card reader, if your computer doesn't come with it.
+* Micro SD card
+* Rasberry Pi's Imager Software
+
+### Step by Step
 1. Plug your SD card into your computer.
 2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
 3. Launch the Rasberry Pi's Imager and click the **CHOOSE OS** button.
 4. Select **Rasberry Pi OS (32 Bit)** from your options to bring back to your main menu.
 5. Now Click, **CHOOSE STORAGE** and select your SD Card
 6. Last, click **WRITE**. It will prompt you when you are done.
-7. Now **eject** and **remove** your SD card and stick it into your Rasberry Pi. The slot is located under the board.
+7. Now **eject** and **remove** your SD card and you ready to move on to assembling your Rasberry Pi!
 
 ## Assembling Your Raspberry Pi
+
+### What you will need
+* Raspberry Pi
+* Heat sink stickers
+* Newly imaged Micro SD card
+* Powercord
+* Wireless/wired mouse
+* Wireless/wired keyboard
+* HDMI Cable
+* Header Extender
+* Adafruit RGB Bonnet
+* LED Matrix
+* Power Cable for RGB LED Matrix (Red/black wire)
+* IDC cable (Gray cable)
+* Small flathead screwdriver
+* 5v 4amp - or - 5v 10amp power supply
+
+### Step by Step
+1. First place your two heatsink stickers based on the location of your instructions. They are easy to place and adjust if needed.
+2. Next, place your Mini SD card into its slot. The slot is located underneath the board.
+3. Place your header extender in the 20pin port on your raspberry pi.
+4. Now sit that aside and grab your RGB bonnet.
+5. Use your flathead screwdriver to screw in your Power Cable for RGB LED Matrix. These are the red and black prongs, with the red cable going to the close slot to your power supply.
+7. Plug in your IDC cable (its gray cable) into the proper slot in your bonnet.
+8. Grab your LED Matrix you will notice there are two ports for your IDC cables (its gray cable) to go in. One in input and the other output. You want to find the port with an arrow pointing inward and plug the other half of your IDC cable into it(its gray cable).
+9. Plug in the port of the black/red cable into the matrix.
+10. Now grab your Rasberry Pi. Place your RGB bonnet on top of the extender pin, but don't press too hard down.
+11. Plug in all your HDMI connected to your monitor, wireless/wired mouse, and wireless/wired keyboard.
+12. Now connect your raspberry power supply and RGB bonnet power supply.
+13. When everything connected and ready to go, plug your power supplies into the wall and watch two lights flash. 
+
 
 ## Starting Up Your Raspberry Pi
 [Watch the how-to video](https://www.youtube.com/watch?v=BpJCAafw2qE)
