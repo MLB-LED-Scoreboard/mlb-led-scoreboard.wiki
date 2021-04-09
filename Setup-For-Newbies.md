@@ -10,7 +10,7 @@
 5. 5v 4amp - or - 5v 10amp power supply
 6. 8GB Class 10 SD/Micro SD Memory Card
 
-### Additional Materials
+### Optional Parts
 1. Computer that has an SD card slot
 2. Keyboard
 3. Mouse
@@ -26,23 +26,22 @@
 Matrix board comes in different sizes and they are defined by the number of LEDs and spacing between each LED. This is really important because the closer the LED are from each other the harder it is to read from a distance. This also affects the size of your LED matrix. A 32x32 at 6mm pitch is about 7.5 inches big whereas a 32x32 at 4mm will be 5 inches big. 
 
 **32x32 RGB LED Matrix** - Perfect to hang or you sit more than 6 feet away.
-* 6mm- https://www.adafruit.com/product/1484
-* 5mm - https://www.adafruit.com/product/2026
-* 4mm - https://www.adafruit.com/product/607
+* [6mm Pitch](https://www.adafruit.com/product/1484)
+* [5mm Pitch](https://www.adafruit.com/product/2026)
+* [4mm Pitch](https://www.adafruit.com/product/607)
 
 **64x32 RGB LED Matrix** - Perfect to hang or you sit more than 6 feet away & want more visual space.
-* 5mm - https://www.adafruit.com/product/2277
-* 4mm - https://www.adafruit.com/product/2278
-* 3mm -  https://www.adafruit.com/product/2279
+* [5mm Pitch](https://www.adafruit.com/product/2277)
+* [4mm Pitch](https://www.adafruit.com/product/2278)
+* [3mm Pitch](https://www.adafruit.com/product/2279)
 
 **64x64 RGB LED Matrix** - Great when you are less than 12 feet away. However, you will need to [modify your RGB bonnet](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
-* 3mm - https://www.adafruit.com/product/4732
-* 2.5mm - https://www.adafruit.com/product/3649
+* [3mm Pitch](https://www.adafruit.com/product/4732)
+* [2.5mm Pitch](https://www.adafruit.com/product/3649)
 
 # Setting Up Your Raspberry Pi
 
 ## Preparing Your Operating System
-We are going to download and write the Raspberry operating system onto our SD card. 
 
 ### What you will need
 * Desktop or notebook computer
@@ -50,7 +49,8 @@ We are going to download and write the Raspberry operating system onto our SD ca
 * Micro SD card
 * Rasberry Pi's Imager Software
 
-### Step by Step [(How-To Video)](https://youtu.be/ntaXWS8Lk34)
+### Step by Step Instructions [(How-To Video)](https://youtu.be/ntaXWS8Lk34)
+
 1. Plug your SD card into your computer.
 2. Download and install the [Raspberry Pi's Imager](https://www.raspberrypi.org/software/). This will let us download and write the OS into our SD card.
 3. Launch the Rasberry Pi's Imager and click the **CHOOSE OS** button.
@@ -80,7 +80,12 @@ We are going to download and write the Raspberry operating system onto our SD ca
 * Small flathead screwdriver
 * 5v 4amp - or - 5v 10amp power supply
 
-### Step by Step
+### Quick Notes
+* The following images are for a Raspberry Pi 4, you can use Pi 3 for this task. The key visual differences are the HDMI ports.
+* Rasberry Pi's do not have a power button. I wouldn't plug your Pi into the wall until the last step.
+* If you don't have a monitor, keyboard, or mouse. You can ignore those steps because you can still set up your Pi and remote it from your computer.
+
+### Step by Step Instructions
 1. First place your two heatsink stickers based on the location of your instructions. They are easy to place and adjust if needed.
 
 
@@ -105,16 +110,24 @@ We are going to download and write the Raspberry operating system onto our SD ca
 
 
 5. Plug in your IDC cable (its gray cable) into the proper slot in your bonnet.
-6. Grab your LED Matrix you will notice there are two ports for your IDC cables (its gray cable) to go in. One in input and the other output. You want to find the port with an arrow pointing inward and plug the other half of your IDC cable into it(its gray cable).
-7. Plug in the port of the black/red cable into the matrix.
+
+![Insert your IDC into the bonnet](https://i.ibb.co/XkWNGWG/step-5-note.png)
+
+6. Grab your LED Matrix you will notice there are two ports for your IDC cables (its gray cable) to go in. One in input and the other output. You want to find the port with an arrow pointing inward and plug the other half of your IDC cable into it(its gray cable). Plug in the port of the black/red cable into the matrix.
+
+![Insert your IDC and power cables into the matrix](https://i.ibb.co/84Sc0ny/step-6-note.png)
+
 8. Now grab your Rasberry Pi. Place your RGB bonnet on top of the extender pin, but don't press too hard down.
+
+![Insert your IDC and power cables into the matrix](https://i.ibb.co/cxm3y54/step-7-note.png)
+
 11. Plug in all your HDMI connected to your monitor, wireless/wired mouse, and wireless/wired keyboard.
 12. Now connect your raspberry power supply and RGB bonnet power supply.
 13. When everything connected and ready to go, plug your power supplies into the wall and watch two lights flash. 
 
 
 ## Starting Up Your Raspberry Pi
-[Watch the how-to video](https://www.youtube.com/watch?v=BpJCAafw2qE)
+[Watch the how-to video](https://youtu.be/BpJCAafw2qE?t=841)
 
 Now plug in the power cord, this will boot up your raspberry pi. Note, a Rasberry Pi does not have a power button. You will have to manually shut this down. If you pull out the cord, you may corrupt your SD card. In booting up your pi once it is shut down, just pull the plug out of the wall and put it back in.
 
