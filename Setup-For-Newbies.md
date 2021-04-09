@@ -129,8 +129,6 @@ Matrix board comes in different sizes and they are defined by the number of LEDs
 ## Starting Up Your Raspberry Pi
 [Watch the how-to video](https://youtu.be/BpJCAafw2qE?t=841)
 
-Now plug in the power cord, this will boot up your raspberry pi. Note, a Rasberry Pi does not have a power button. You will have to manually shut this down. If you pull out the cord, you may corrupt your SD card. In booting up your pi once it is shut down, just pull the plug out of the wall and put it back in.
-
 Key things you will need to do;
 * Connect to your wifi
 * Update your admin password
@@ -139,7 +137,29 @@ Key things you will need to do;
 
 # Setting Up The MLB Scoreboard
 
-## Install the Software
+## Installing the Software
+1. Open up the terminal, you will be using this a lot to run and edit this project.
+2. First we are going to check for updates. Type this into your terminal and hit enter
+
+`sudo apt-get update`
+
+3. Next we going to get Git for cloning this repo and PIP for installing the scoreboard software. Type this in and hit enter.
+
+`sudo apt-get install git python-pip`
+
+3. Going to pull and download the files from Git. Type this in and hit enter.
+
+`git clone --recursive https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard`
+
+4. Now we want to enter it into that folder to install it. We do this by 
+
+`cd mlb-led-scoreboard/`
+
+5. Next we want to run the installation for the software. We do this by
+
+`sudo ./install.sh`
+
+6. You will be prompted with Yes/No questions. Just hit **y** both times.
 
 ## Running the Scoreboard
 
@@ -172,16 +192,11 @@ Third, try purchasing a higher voltage power supply. Try using a 5v 10amp power 
 
 
 # Additional Mods
-### Scoreboard Case Ideas
-Some used a shadowbox frame that you can get on amazon or Micheals. You can explore https://www.thingiverse.com/ for 3d printed ideas
-* https://www.thingiverse.com/thing:3247669
-* https://www.thingiverse.com/thing:2732552
-* https://www.thingiverse.com/thing:4248711 
 
 ### 64x64 Panel Mod
 If you are using a bonnet, you will need to place a dot of solder on 8 on the E. I recommend looking over the this [How To Guide](https://cdn-learn.adafruit.com/assets/assets/000/063/007/medium640/led_matrices_addr-e-pad-bonnet.jpg?1538677462)
 
-### Creating a timer to turn on and off your scroreboard
+### Creating a timer to turn on and off your scoreboard
 You might not always want your scoreboard on. This is how you can set up a timer to turn and off your scoreboard.
 
 First, following the steps listed here to create the service - https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Creating-a-systemd-startup-script
