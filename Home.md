@@ -48,3 +48,10 @@
 * [Using iOS Shortcuts with the scoreboard](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/wiki/Interacting-with-the-scoreboard-with-iOS-Shortcuts)
 
 * Don't run a GUI on your Pi. It kills the performance needed to run the scoreboard. Once you've set up WiFi on your Pi, run it headless through SSH. Alternatively, you can set up your Pi entirely headless through SSH by [creating a wpa_supplicant.conf text file](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) when flashing the SD card, causing the Pi to automatically connect to WiFi when it boots for the first time.
+  * [Running your Pi headless](https://www.digikey.com/en/maker/blogs/2018/how-to-boot-to-command-line-and-ssh-on-raspberry-pi)
+
+* INSTALL FREEZING: There is a known issue with the `lxml` dependency taking a _very_ long time to install. This is especially noticeable on lower-memory models of Pi (reports of issues on Zero, 3A+). If you're affected by this issue, you can try using `apt-get` as an alternative installation method:
+
+```
+sudo apt-get install python-lxml
+```
