@@ -174,9 +174,9 @@ This layout optimizes the screen real estate and attempts to visually balance on
   },
   "status": {
     "text": {
-      "x": 32,
-      "y": 30,
-      "short_text": false
+      "x": 49,
+      "y": 15,
+      "short_text": true
     },
     "scrolling_text": {
       "x": 0,
