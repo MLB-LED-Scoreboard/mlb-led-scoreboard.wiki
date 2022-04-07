@@ -8,9 +8,9 @@ Wants=network-online.target
 After=network.target network-online.target
 
 [Service]
-Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2"
+Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2 --led-gpio-mapping=adafruit-hat"
 WorkingDirectory=/home/pi/mlb-led-scoreboard
-ExecStart=/usr/bin/python main.py $SCOREBOARD_ARGS
+ExecStart=/usr/bin/python3 main.py $SCOREBOARD_ARGS
 Restart=always
 RestartSec=2
 
