@@ -1,3 +1,5 @@
+:warning: This layout is likely incompatible with release of v5.0.0. This material is useful as a reference for the capabilities custom templates only. Use at your own risk. :warning:
+
 This layout optimizes the screen real estate and attempts to visually balance on screen information.
 
 ![64x32 layout](https://i.imgur.com/uwTAaPz.png)
