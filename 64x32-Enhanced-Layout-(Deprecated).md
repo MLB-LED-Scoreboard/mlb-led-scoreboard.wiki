@@ -1,3 +1,5 @@
+:warning: This layout is likely incompatible with release of v5.0.0. This material is useful as a reference for the capabilities custom templates only. Use at your own risk. :warning:
+
 Enhancement of v3.2.1 default 64x32 LED layout.
 - added line between team names (looks nicer especially if teams have same background color)
 - aligned inning number and scores
