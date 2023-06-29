@@ -6,6 +6,7 @@ To get started, you'll need to create a new file. Let's call it `mlb-led-scorebo
 Description=MLB LED Scoreboard
 Wants=network-online.target time-sync.target
 After=network.target network-online.target time-sync.target
+ExecStartPre=/bin/sleep/15
 
 [Service]
 Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2 --led-gpio-mapping=adafruit-hat"
