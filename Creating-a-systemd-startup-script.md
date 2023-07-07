@@ -32,18 +32,18 @@ $  sudo systemctl enable mlb-led-scoreboard.service
 
 Your Raspberry Pi is now set up to load the MLB LED Scoreboard script every time it boots. But we should make sure the script works first.
 ```
-$  sudo service mlb-led-scoreboard start
+$  sudo systemctl start mlb-led-scoreboard
 ```
 
 You should now see your scoreboard working! You can pretty easily start, stop and restart the scoreboard any time now.
 ```
-$  sudo service mlb-led-scoreboard restart
-$  sudo service mlb-led-scoreboard stop
+$  sudo systemctl restart mlb-led-scoreboard
+$  sudo systemctl stop mlb-led-scoreboard
 ```
 
 It's beyond the scope of this wiki page to troubleshoot things if things don't work for you. If the `service start` command doesn't start your scoreboard. First, check all of the paths and arguments in the service script to make sure they are the ones you would normally use while starting your script from the command line. Next, use the following command to get a glimpse of the last outputted message from the service script. It should give you a pretty good idea of what's going wrong. Any time you make modifications to the service file, you'll need to run `sudo systemctl enable mlb-led-scoreboard.service` again to update the changes.
 ```
-$  sudo service mlb-led-scoreboard status
+$  sudo systemctl status mlb-led-scoreboard
 ```
 
 One last command you can use if you're having issues with the scoreboard to view a full log of what the scoreboard has been printing in the background is as follows. You can change the `--since` attribute to whatever time you wish to look at.
