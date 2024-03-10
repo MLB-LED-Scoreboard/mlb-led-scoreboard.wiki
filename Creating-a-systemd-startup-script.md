@@ -4,7 +4,7 @@ To get started, you'll need to create a new file. Let's call it `mlb-led-scorebo
 
 Depending on your software version, its contents should be:
 <details>
-<summary><strong>v7.x.x and lower</strong></summary>
+<summary><strong>v7.x.x and lower</strong> (Expand)</summary>
 
 ```
 [Unit]
@@ -25,7 +25,7 @@ WantedBy=multi-user.target
 ```
 </details>
 <details>
-<summary><strong>v8.0.0 and higher</strong></summary>
+<summary><strong>v8.0.0 and higher</strong> (Expand)</summary>
 
 ```
 [Unit]
