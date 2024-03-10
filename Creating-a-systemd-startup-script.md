@@ -37,7 +37,7 @@ ExecStartPre=/bin/sleep/15
 [Service]
 Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2 --led-gpio-mapping=adafruit-hat"
 WorkingDirectory=/home/pi/mlb-led-scoreboard
-ExecStart=./main.py $SCOREBOARD_ARGS
+ExecStart=/home/pi/mlb-led-scoreboard/main.py $SCOREBOARD_ARGS
 Restart=always
 RestartSec=2
 
