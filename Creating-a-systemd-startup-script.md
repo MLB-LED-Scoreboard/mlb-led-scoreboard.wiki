@@ -2,31 +2,7 @@ If you're running the MLB LED Scoreboard on a Raspberry Pi, Raspian is probably 
 
 To get started, you'll need to create a new file. Let's call it `mlb-led-scoreboard.service` for consistency.
 
-Depending on your software version, its contents should be:
-<details>
-<summary><strong>v7.x.x and lower</strong> (Expand)</summary>
-
-```
-[Unit]
-Description=MLB LED Scoreboard
-Wants=network-online.target time-sync.target
-After=network.target network-online.target time-sync.target
-ExecStartPre=/bin/sleep/15
-
-[Service]
-Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2 --led-gpio-mapping=adafruit-hat"
-WorkingDirectory=/home/pi/mlb-led-scoreboard
-ExecStart=/usr/bin/python3 main.py $SCOREBOARD_ARGS
-Restart=always
-RestartSec=2
-
-[Install]
-WantedBy=multi-user.target
-```
-</details>
-<details>
-<summary><strong>v8.0.0 and higher</strong> (Expand)</summary>
-
+Its contents should be:
 ```
 [Unit]
 Description=MLB LED Scoreboard
@@ -44,7 +20,6 @@ RestartSec=2
 [Install]
 WantedBy=multi-user.target
 ```
-</details>
 
 It should be obvious what you can edit to make sure this works with your setup. `SCOREBOARD_ARGS=` should be set to the command line arguments you would normally pass to configure your LED matrix and `WorkingDirectory` needs to be set to the directory where you checked out the mlb-led-scoreboard repo.
 
