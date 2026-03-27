@@ -4,10 +4,12 @@ v9.0.0 is the biggest release for this project in a long time and represents a b
 
 While we've tried to make the process simple, the reality is we aren't able to automate everything, so we've built this document and associated tooling to help you upgrade safely.
 
-> [!INFO]  
+---
+> [!IMPORTANT]  
 > This page only applies to you if you use custom configurations. If that doesn't apply to you, the normal upgrade process will work.
 >
 > https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard?tab=readme-ov-file#updating
+---
 
 # Changes
 
