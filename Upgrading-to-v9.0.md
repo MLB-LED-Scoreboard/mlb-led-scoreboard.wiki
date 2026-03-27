@@ -44,13 +44,13 @@ python version.py
 #=> MLB LED Scoreboard v8.5.9
 ```
 
-## If you're not on v8.5.9
-
-Checkout the v8.5.9 release first.
+If you're not on v8.5.9, heckout the v8.5.9 release first.
 
 ```sh
 git checkout v8.5.9
 ```
+
+## Generating default configs
 
 Run the installer with configs-only flags. Follow the prompts to validate your configs, and accept the automatic updates to your configs (if any).
 
@@ -58,6 +58,34 @@ Run the installer with configs-only flags. Follow the prompts to validate your c
 sudo ./install.sh --skip-python --skip-matrix
 ```
 
-## Now you're on v8.5.9
+This will populate your existing configs with default values from the example files, which you can edit later. Be aware this erases keys that are no longer in use, so you probably should backup files if you are concerned.
 
+## Updating Configs
 
+You can obviously manually update configurations if you like by using the changelog above.
+
+With this release, we have a few new tools available that can help you do this.
+
+### GUI Config Editor
+
+We have a new GUI configuration editor at https://mlb-led-scoreboard.github.io which will allow you to create valid configurations.
+
+Select the version of your software from the version dropdown and use the editor to complete your config. You can export as a file or via clipboard.
+
+At time of writing the editor does not support importing existing configs. This could be a future enhancement.
+
+### Rotation Converter
+
+There is a script to convert old key-based rotation settings to the new rotation structure.
+
+You can run this script with:
+
+```sh
+python upgrade_to_v9.py
+```
+
+This only updates the rotations, so double check everything else is correct!
+
+# Questions
+
+Reach out in [Discord](https://discord.gg/FdD6ec9fdt)!
