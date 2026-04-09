@@ -16,7 +16,7 @@ While we've tried to make the process simple, the reality is we aren't able to a
 All configs now have a `$schema` and a `format`. These are required! Don't remove them.
 
 * `config.json`
-  - Added 'matrix' subsection. This can contain command line flags. [full documentation for the `matrix` subsection](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#saving-flags-in-configjson).
+  - Added `matrix` subsection. This can contain command line flags. [full documentation for the `matrix` subsection](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#saving-flags-in-configjson).
   - Added `rotation.screens` list. See the [full documentation for screen rotation](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#controlling-what-shows-on-the-board-rotationscreens).
   - `preferred` has been removed. (Replaced by `rotations.screens`)
   - `news_ticker` has had `team_offday`, `always_display`, `preferred_teams`, and `display_no_games_live` removed. (Replaced by `rotations.screens`)
