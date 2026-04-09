@@ -16,6 +16,7 @@ While we've tried to make the process simple, the reality is we aren't able to a
 All configs now have a `$schema` and a `format`. These are required! Don't remove them.
 
 * `config.json`
+  - Added 'matrix' subsection. This can contain command line flags. [full documentation for the `matrix` subsection](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#saving-flags-in-configjson).
   - Added `rotation.screens` list. See the [full documentation for screen rotation](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#controlling-what-shows-on-the-board-rotationscreens).
   - `preferred` has been removed. (Replaced by `rotations.screens`)
   - `news_ticker` has had `team_offday`, `always_display`, `preferred_teams`, and `display_no_games_live` removed. (Replaced by `rotations.screens`)
@@ -44,7 +45,7 @@ python version.py
 #=> MLB LED Scoreboard v8.5.9
 ```
 
-If you're not on v8.5.9, heckout the v8.5.9 release first.
+If you're not on v8.5.9, checkout the v8.5.9 release first.
 
 ```sh
 git checkout v8.5.9
@@ -55,10 +56,10 @@ git checkout v8.5.9
 Run the installer with configs-only flags. Follow the prompts to validate your configs, and accept the automatic updates to your configs (if any).
 
 ```sh
-sudo ./install.sh --skip-python --skip-matrix
+sudo ./install.sh --skip-python
 ```
 
-This will populate your existing configs with default values from the example files, which you can edit later. Be aware this erases keys that are no longer in use, so you probably should backup files if you are concerned.
+This will populate your existing configs with default values from the example files, which you can edit later. Be aware this erases keys that are no longer in use. There is a backup file created so you can revert this if you need to, it will be named `<original_filename>.json.bak`.
 
 ## Updating Configs
 
