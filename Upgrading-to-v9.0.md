@@ -38,7 +38,14 @@ This section depends on your current version. Ideally, you attempt an upgrade to
 
 The following sections assume you are in the `mlb-led-scoreboard` directory (or wherever you installed the project).
 
-## Check your version
+The process is as follows:
+1. Checkout v8.5.9 if you haven't already done so
+2. Move to v8.5.9-compatible config files if updates are required
+3. Checkout and install the latest release
+4. Update configs for v9.0.0
+5. Install!
+
+## 1. Checkout v8.5.9
 
 ```sh
 python version.py
@@ -53,7 +60,7 @@ If you're not on v8.5.9, checkout the v8.5.9 release first.
 git checkout v8.5.9
 ```
 
-## Generating default configs
+## 2. Move to v8.5.9-compatible configs
 
 Run the installer with configs-only flags. Follow the prompts to validate your configs, and accept the automatic updates to your configs (if any).
 
@@ -63,7 +70,15 @@ sudo ./install.sh --skip-python
 
 This will populate your existing configs with default values from the example files, which you can edit later. Be aware this erases keys that are no longer in use. There is a backup file created so you can revert this if you need to, it will be named `<original_filename>.json.bak`.
 
-## Updating Configs
+## 3. Checkout the latest release
+
+This procedure is identical to the upgrade procedure in the README.
+
+```sh
+git checkout master && git pull
+```
+
+## 4. Update configs for v9.0.0
 
 You can obviously manually update configurations if you like by using the changelog above.
 
@@ -88,6 +103,16 @@ python upgrade_to_v9.py
 ```
 
 This only updates the rotations, so double check everything else is correct!
+
+## 5. Install!
+
+Finally, with configs ready to go you can install the software which will pull in new dependencies and validate your configs one more time.
+
+```sh
+sudo ./install.sh
+```
+
+As before this creates a backup if needed.
 
 # Questions
 
