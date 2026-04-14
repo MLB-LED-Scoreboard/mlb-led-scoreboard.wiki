@@ -18,14 +18,14 @@ All configs now have a `$schema` and a `format`. **These are required!** Don't r
 All configs also have a `plugins` subsection added. This is empty by default and can contain 3rd-party plugin configuration. Plugin authors should provide this configuration as needed.
 
 * `config.json`
-  - Added `matrix` subsection. This can contain command line flags. [full documentation for the `matrix` subsection](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#saving-flags-in-configjson).
-  - Added `rotation.screens` list. See the [full documentation for screen rotation](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#controlling-what-shows-on-the-board-rotationscreens).
+  - Added `matrix` subsection. This can contain command line flags. [full documentation for the `matrix` subsection](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/dev/README.md#saving-flags-in-configjson).
+  - Added `rotation.screens` list. See the [full documentation for screen rotation](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/dev/README.md#controlling-what-shows-on-the-board-rotationscreens).
   - `preferred` has been removed. (Replaced by `rotations.screens`)
   - `news_ticker` has had `team_offday`, `always_display`, `preferred_teams`, and `display_no_games_live` removed. (Replaced by `rotations.screens`)
   - `standings` now only specifies which `divisions` you wish to see. (Other options replaced by `rotations.screens`)
   - Moved `pregame_weather` to `weather.pregame`, functionality unchanged.
   - Moved `full_team_names` and `short_team_names_for_runs_hits` to individual `coordinates/wxhy.example.json` files.
-  - Changed `preferred_game_delay_multiplier` to `sync_delay_seconds`. The functionality is also change to be a lot simpler -- specify how many seconds you want to delay. [Full documentation for delay](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/master/README.md#synchronizing-with-broadcasts) is available.
+  - Changed `preferred_game_delay_multiplier` to `sync_delay_seconds`. The functionality is also changed to be a lot simpler -- specify how many seconds you want to delay. [Full documentation for delay](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard/blob/dev/README.md#synchronizing-with-broadcasts) is available.
 * `coordinates/wxhy.json` (depending on your matrix size)
   - `teams.name.full` specifies whether to use team full names or abbreviations. Equivalent to `config.json#full_team_names`
   - Renamed `runs` to `line_score`.
