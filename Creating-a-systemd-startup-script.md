@@ -4,21 +4,21 @@ To get started, you'll need to create a new file. Let's call it `mlb-led-scorebo
 
 Its contents should be:
 ```
-[Unit]
-Description=MLB LED Scoreboard
-Wants=network-online.target time-sync.target
-After=network.target network-online.target time-sync.target
-ExecStartPre=/bin/sleep/15
+  [Unit]
+  Description=MLB LED Scoreboard
+  Wants=network-online.target time-sync.target
+  After=network.target network-online.target time-sync.target
 
-[Service]
-Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2 --led-gpio-mapping=adafruit-hat"
-WorkingDirectory=/home/pi/mlb-led-scoreboard
-ExecStart=/home/pi/mlb-led-scoreboard/main.py $SCOREBOARD_ARGS
-Restart=always
-RestartSec=2
+  [Service]
+  Environment="SCOREBOARD_ARGS=--led-brightness=40 --led-slowdown-gpio=2 --led-gpio-mapping=adafruit-hat"
+  WorkingDirectory=/home/pi/mlb-led-scoreboard
+  ExecStartPre=/bin/sleep 15
+  ExecStart=/home/pi/mlb-led-scoreboard/venv/bin/python /home/pi/mlb-led-scoreboard/main.py $SCOREBOARD_ARGS
+  Restart=always
+  RestartSec=2
 
-[Install]
-WantedBy=multi-user.target
+  [Install]
+  WantedBy=multi-user.target
 ```
 
 It should be obvious what you can edit to make sure this works with your setup. `SCOREBOARD_ARGS=` should be set to the command line arguments you would normally pass to configure your LED matrix and `WorkingDirectory` needs to be set to the directory where you checked out the mlb-led-scoreboard repo.
